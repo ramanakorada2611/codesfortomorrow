@@ -4,9 +4,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node dist/server.js",
-    "dev": "nodemon dist/server.js",
-    "build": "tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && nodemon dist/server.js",
+    "build": "node init && tsc",
     "watch": "tsc --watch"
   },
   "keywords": [],
@@ -25,6 +25,7 @@
     "morgan": "^1.10.0",
     "mysql2": "^3.12.0",
     "node-cache": "^5.1.2",
+    "node-fetch": "^3.3.2",
     "reflect-metadata": "^0.2.2",
     "socket.io": "^4.8.1",
     "typeorm": "^0.3.20"
